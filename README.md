@@ -5,7 +5,6 @@ A private chat app that runs Llama 3.2 entirely on your own computer. No account
 
 Built by RYU as my first vibe-coded project, using Claude to write the code.
 
-![Kyōsuke screenshot](screenshot.png)
 
 ## How it works
 
